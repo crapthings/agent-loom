@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "loomscope": {
+      "type": "http",
+      "url": "https://loomscope.vortexislabs.com/mcp",
+      "bearer_token_env_var": "LOOMSCOPE_MCP_TOKEN"
+    }
+  }
+}

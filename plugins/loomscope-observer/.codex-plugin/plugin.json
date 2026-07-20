@@ -1,0 +1,19 @@
+{
+  "name": "loomscope-observer",
+  "version": "0.1.0",
+  "description": "Trace long-running Codex work in Loomscope.",
+  "author": {
+    "name": "Loomscope"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Loomscope Observer",
+    "shortDescription": "Trace long-running Codex work.",
+    "longDescription": "Reports meaningful progress, blockers, and outcomes to Loomscope.",
+    "developerName": "Loomscope",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Help me use Loomscope Observer."
+  },
+  "mcpServers": "./.mcp.json"
+}

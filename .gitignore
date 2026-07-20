@@ -1,0 +1,21 @@
+# Dependencies and generated output
+node_modules/
+dist/
+.vite/
+coverage/
+.wrangler/
+
+# Local Cloudflare and application secrets
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.env
+.env.*
+!.env.example
+.loomscope.secrets.json
+*.pem
+*.key
+
+# Local machine files
+.DS_Store
+*.log

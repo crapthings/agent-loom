@@ -1,0 +1,4 @@
+# Use distinct, long random values. Never commit .dev.vars.
+DASHBOARD_PASSWORD=replace-with-a-long-dashboard-password
+DASHBOARD_SESSION_SECRET=replace-with-a-random-session-signing-secret
+MCP_WRITE_TOKEN=replace-with-a-long-agent-write-token

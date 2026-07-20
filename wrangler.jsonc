@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "loomscope",
+  "main": "src/worker/index.js",
+  "compatibility_date": "2026-07-20",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "loomscope.vortexislabs.com",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "loomscope",
+      "database_id": "83c82330-0290-4508-a82e-6050dfcc6f96",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

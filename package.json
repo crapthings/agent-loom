@@ -1,0 +1,30 @@
+{
+  "name": "loomscope",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite --host 0.0.0.0",
+    "dev:worker": "wrangler dev --local --port 8787",
+    "lint": "standard \"src/**/*.{js,jsx}\" \"test/**/*.js\"",
+    "test": "node --test test/*.test.js",
+    "check": "pnpm lint && pnpm test && pnpm build",
+    "deploy": "pnpm build && wrangler deploy"
+  },
+  "dependencies": {
+    "@floating-ui/react": "^0.27.20",
+    "@tailwindcss/vite": "latest",
+    "@vitejs/plugin-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "zustand": "latest"
+  },
+  "devDependencies": {
+    "standard": "latest",
+    "tailwindcss": "latest",
+    "vite": "latest",
+    "wrangler": "latest"
+  }
+}

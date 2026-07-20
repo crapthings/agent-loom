@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "DM Mono", "SFMono-Regular", ui-monospace, monospace;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", ui-monospace, monospace;
+  --color-olive-50: #f7f7ee;
+  --color-olive-100: #ececda;
+  --color-olive-200: #d9dabd;
+  --color-olive-300: #c0c49a;
+  --color-olive-400: #9da56f;
+  --color-olive-500: #7d8752;
+  --color-olive-600: #606b3f;
+  --color-olive-700: #4c5734;
+  --color-olive-800: #3d462c;
+  --color-olive-900: #303823;
+  --color-olive-950: #202719;
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { background: var(--color-olive-50); }
+  body { margin: 0; min-width: 320px; background: var(--color-olive-50); color: var(--color-olive-950); font-family: var(--font-mono); }
+  button, input { font: inherit; }
+  button { cursor: pointer; }
+  ::selection { background: var(--color-olive-300); color: var(--color-olive-950); }
+}
